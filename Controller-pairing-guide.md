@@ -132,7 +132,7 @@ This is only needed for older BT keyboard, BT 4.0+ (LE) will not ask for a pin.
 1. Download and install [Sixaxis Pair Tool](https://sixaxispairtool.en.lo4d.com/windows#:~:text=The%20Sixaxis%20Pair%20Tool%20is,games%20with%20your%20PS3%20controller.)
 2. Determine BlueRetro MAC address
 
-- Open https://blueretro.io/ in a chrome web browser (desktop/android).
+- Open https://ppspainx.github.io/BlueRetroWebCfg/ in a chrome web browser (desktop/android).
 - Navigate to "BlueRetro System Manager".
 - Click on "Connect BlueRetro".
 - Pair your device.
@@ -171,7 +171,7 @@ This is only needed for older BT keyboard, BT 4.0+ (LE) will not ask for a pin.
 
 3. Determine BlueRetro MAC address
 
-- Open https://blueretro.io/ in a chrome web browser (desktop/android)
+- Open https://ppspainx.github.io/BlueRetroWebCfg/ in a chrome web browser (desktop/android)
 - Navigate to "BlueRetro System Manager"
 - Click on "Connect BlueRetro"
 - Pair your device
@@ -247,7 +247,7 @@ Update firmware via the [Xbox accessories Win10 app](https://apps.microsoft.com/
 
 ## 6.3 - Dual Joycon Pairing Guide
 
-1. Go to https://blueretro.io/presets.html and connect to your BlueRetro.
+1. Go to https://ppspainx.github.io/BlueRetroWebCfg/presets.html and connect to your BlueRetro.
 2. First select output 1 and select "Switch Left Joycon Upright" click save, wait for green text to appear.\
    <img width="281" alt="chrome_CosPbgOsVu" src="https://user-images.githubusercontent.com/3744056/180513746-d27d6cda-9b59-4c58-8875-885ec6b73f68.png">
 3. Then select output 2 and select "Switch Right Joycon Upright" click save, wait for green text to appear.\

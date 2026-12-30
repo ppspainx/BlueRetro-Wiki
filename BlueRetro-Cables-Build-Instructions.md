@@ -40,11 +40,11 @@ Typical parallel input system simply use a switch between input line and GND whi
 The input line idle high via a pull-up resistor in the console. To best emulate this behavior use the open drain
 schematic.
 
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para1P_OD.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para1P_OD.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para1P_OD.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para1P_OD.pdf)
 
 If for a specific application you need the line to be actively be driven high you can follow the Push-Pull variant.
 
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para1P_PP.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para1P_PP.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para1P_PP.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para1P_PP.pdf)
 
 For both schema variant configure/flash the Parallel_1P_PP BlueRetro Push-Pull mode/FW. For 5V system the OD is handled by the 74AHCT125N.
 
@@ -105,11 +105,11 @@ Typical parallel input system simply use a switch between input line and GND whi
 The input line idle high via a pull-up resistor in the console. To best emulate this behavior use the open drain
 schematic.
 
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para2P_OD.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para2P_OD.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para2P_OD.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para2P_OD.pdf)
 
 If for a specific application you need the line to be actively be driven high you can follow the Push-Pull variant.
 
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para2P_PP.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Para2P_PP.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para2P_PP.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Para2P_PP.pdf)
 
 For both schema variant configure/flash the Parallel_2P_PP BlueRetro Push-Pull mode/FW. For 5V system the OD is handled by the 74AHCT125N.
 
@@ -169,9 +169,9 @@ IO22 | SMS P2 | 3 | P2_L | Player 2 D2 | No
 * Famicom controller plug (x1) (Optional)
 
 ### Cable schematic
- [NES Schematic (2x NES ports)](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/NES.pdf)\
- [AV Famicom Schematic (2x NES ports + 1x Famicom Exp port)](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/AVFC.pdf)\
- [Famicom Schematic (1x Famicom Exp port)](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/FC.pdf)
+ [NES Schematic (2x NES ports)](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/NES.pdf)\
+ [AV Famicom Schematic (2x NES ports + 1x Famicom Exp port)](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/AVFC.pdf)\
+ [Famicom Schematic (1x Famicom Exp port)](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/FC.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to 3.3V and IO33, I34 & I35 to GND.
@@ -230,7 +230,7 @@ No auto detection in universal FW, configure Parallel_2P_PP system in web or use
 * Genesis DB9 controller plug (x2)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/7800.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/7800.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/7800.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/7800.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect IO32, I34, I35 & I39 to GND
@@ -250,7 +250,7 @@ No auto detection in universal FW, configure Parallel_2P_PP system in web or use
 * Mini-DIN-8 plug and/or DIB-8 plug (x1)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/PCE.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/PCE.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/PCE.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/PCE.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to 3.3V and IO19, IO21, IO22, IO25, IO32, I34 & I35 to GND.
@@ -301,7 +301,7 @@ IO26 | PCE/TG16 P1 | 7 | P1_OE | Player 1 /OE | Yes
 * Genesis DB9 controller plug (x2)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Genesis.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Genesis.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Genesis.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Genesis.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to 3.3V and I34 to GND.
@@ -368,7 +368,7 @@ IO22 | GENESIS P2 | 3 | P2_L | Player 2 D2 | No
 * SNES controller plug (x2) (For multitap support 7 conductor are required, get a 3rd SNES extension for pin donation and use cable from PSX/Genesis/Saturn for the extra wires)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/SNES.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/SNES.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/SNES.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/SNES.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to GND and IO33, I34 & I35 to GND.
@@ -424,7 +424,7 @@ IO26 | SNES P2 | 6 | P2_SEL | Multitap 2 CTRL | No
 * Mini-DIN-8 plug (x1 or x2)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/CDI.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/CDI.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/CDI.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/CDI.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to GND and IO25, IO32, IO33, I34 & I35 to GND.
@@ -471,7 +471,7 @@ IO19 | CDI P2 | Front: 1 or Rear: 2 | RXD | Data | No
 * Genesis controller plug (x1)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/3DO.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/3DO.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/3DO.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/3DO.pdf)
 
 ### Assembly instructions
 * Connect IO19 (DB25-16) & IO18 (DB25-4) together (CS signal generator)
@@ -517,7 +517,7 @@ IO22 | 3DO P1 | 7 | CLK | Clock | Yes
 * NeoGeo DB15 controller cable (x1) (or any other 15 conductors cable)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/JAG.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/JAG.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/JAG.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/JAG.pdf)
 
 ## SMD Cable PCB
 
@@ -568,7 +568,7 @@ I36 | JAGUAR P1 | 1 | J3 | Player 1 COL IN | Yes
 * 33 ohm resistors (x10) (DKPN: S33CACT-ND PN: RNMF14FTC33R0)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/PS.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/PS.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/PS.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/PS.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to GND and I35 to GND.
@@ -627,7 +627,7 @@ IO25 | PSX/PS2 P2 | 9 | P2_DSR | Player 2 ACK | No
 * Saturn controller plug (x2)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Saturn.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Saturn.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Saturn.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Saturn.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to GND and IO32 & I34 to GND.
@@ -685,7 +685,7 @@ IO22 | SATURN P2 | 8 | P2_L | Player 2 D2 | No
 * SNES controller plug (x2) (Take female pins out of SNES shell and make them hold together with hot glue)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/PCFX.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/PCFX.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/PCFX.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/PCFX.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to GND and IO21, IO25, IO32, I34 & I35 to GND.
@@ -744,7 +744,7 @@ No instruction yet, inspire yourself from the SMD Cable PCB version.
 * USB-A plug (x1)
 
 ### Cable schematic
-[https://github.com/darthcloud/BlueRetroHW/blob/master/Cables/jvs/jvs.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/Cables/jvs/jvs.pdf)
+[https://github.com/ppspainx/BlueRetroHW/blob/master/Cables/jvs/jvs.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/Cables/jvs/jvs.pdf)
 
 ### Assembly instructions
 ![](img/cables/jvs_f.png)
@@ -779,7 +779,7 @@ No auto detection in universal FW, configure Virtual Boy system in web or use de
 * 9V PSU 5.5mm/2.1mm center positive (DKPN: 993-1344-ND PN: PSAC30U-090L6)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/VB.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/VB.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/VB.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/VB.pdf)
 
 ## SMD Cable PCB
 
@@ -822,7 +822,7 @@ IO19 | VB P1 | 1 | DATA | Data | Yes
 * N64 controller plug (x4)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/N64.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/N64.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/N64.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/N64.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to 3.3V and IO21, IO22, IO25, IO32, IO33, I34 & I35 to GND.
@@ -873,7 +873,7 @@ GND | N64 P4 | 3 | GND | BlueRetro Power | No
 * Dreamcast controller plug (x4)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Dreamcast.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Dreamcast.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Dreamcast.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Dreamcast.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to 3.3V and IO25, IO32, IO33, I34 & I35 to GND.
@@ -926,7 +926,7 @@ GND | DC P4 | 3, 4, SH | GND | BlueRetro Power | No
 * GameCube controller plug (x4)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/GameCube.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/GameCube.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/GameCube.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/GameCube.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to GND and IO21, IO22, IO25, IO32, IO33, I34 & I35 to GND.
@@ -979,7 +979,7 @@ If you want to do an internal install see [here](BlueRetro-SNES-Mini-Internal-In
 * Wii extension controller plug (x2)
 
 ### Cable schematic
- [https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Wii.pdf](https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/Wii.pdf)
+ [https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Wii.pdf](https://github.com/ppspainx/BlueRetroHW/blob/master/DIY/Wii.pdf)
 
 ### Assembly instructions
 * If using an universal FW, make sure to connect I39 to GND and IO19, IO21, IO22, IO32, IO33, I34 & I35 to GND.
